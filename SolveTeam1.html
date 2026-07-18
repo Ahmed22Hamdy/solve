@@ -1,0 +1,170 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GamingX</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial;
+      }
+
+      body {
+        background: #0b1020;
+        color: #fff;
+        overflow-x: auto;
+      }
+
+      .container {
+        width: 1500px;
+        margin: auto;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 30px;
+      }
+
+      .logo {
+        font-size: 44px;
+        color: #ffd54a;
+      }
+
+      ul {
+        display: flex;
+        gap: 60px;
+        list-style: none;
+        font-size: 24px;
+      }
+      a {
+        text-decoration: none;
+        color: #fff;
+      }
+      a:hover {
+        color: #ffd54a;
+      }
+
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        padding: 80px 30px;
+      }
+
+      .left {
+        width: 700px;
+      }
+
+      h1 {
+        font-size: 96px;
+      }
+
+      p {
+        font-size: 28px;
+        margin: 30px 0;
+      }
+
+      button {
+        width: 200px;
+        height: 50px;
+        border-radius: 20px;
+      }
+
+      .hero img {
+        width: 720px;
+      }
+
+      .cards {
+        display: flex;
+        gap: 30px;
+        padding: 30px;
+      }
+
+      .card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 350px;
+        height: 220px;
+        background: #273865;
+        padding: 20px;
+      }
+
+      .gallery {
+        display: flex;
+        gap: 30px;
+        padding: 30px;
+      }
+
+      .gallery img {
+        width: 350px;
+        height: 220px;
+      }
+
+      .pricing {
+        display: flex;
+        gap: 30px;
+        padding: 30px;
+      }
+
+      .plan {
+         display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 460px;
+        background: #18233f;
+        padding: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <nav>
+        <div class="logo">GamingX</div>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Games</a></li>
+          <li><a href="#">Store</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Support</a></li>
+        </ul>
+      </nav>
+      <section class="hero">
+        <div class="left">
+          <h1>Play Beyond Reality</h1>
+          <p>Join thousands of gamers.</p>
+          <button>Start Playing</button>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200"
+        />
+      </section>
+      <section class="cards">
+        <div class="card">FPS</div>
+        <div class="card">RPG</div>
+        <div class="card">Racing</div>
+        <div class="card">Sports</div>
+      </section>
+      <section class="gallery">
+        <img
+          src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800"
+        /><img
+          src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=800"
+        /><img
+          src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800"
+        /><img
+          src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800"
+        />
+      </section>
+      <section class="pricing">
+        <div class="plan">Basic</div>
+        <div class="plan">Pro</div>
+        <div class="plan">Elite</div>
+      </section>
+    </div>
+  </body>
+</html>
